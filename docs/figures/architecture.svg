@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 508" width="1320" height="508" role="img" aria-labelledby="title text">
+<title id="title">XTCP system architecture</title>
+<desc id="text">TX travels from user logic through XTCP and a board PHY to a host socket. RX returns to an application receive ring. The endpoint also terminates UDP register requests.</desc>
+<g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="1" y="1" width="1318" height="506" rx="14" fill="#ffffff" stroke="#d1dce7" stroke-width="1.7"/>
+<rect x="22" y="18" width="224" height="303" rx="12" fill="#f4f8fc" stroke="#d3e1ef" stroke-width="1.7"/>
+<rect x="286" y="18" width="600" height="303" rx="12" fill="#11263d" stroke="none" stroke-width="1.7"/>
+<rect x="940" y="18" width="156" height="303" rx="12" fill="#f4f8fc" stroke="#d3e1ef" stroke-width="1.7"/>
+<rect x="1142" y="18" width="156" height="303" rx="12" fill="#f4f8fc" stroke="#d3e1ef" stroke-width="1.7"/>
+<text x="134" y="54" fill="#11263d" font-size="24" font-weight="600" text-anchor="middle">User logic</text>
+<text x="306" y="54" fill="#ffffff" font-size="25" font-weight="700" text-anchor="start">XTCP   /   FPGA endpoint</text>
+<text x="864" y="52" fill="#c5daef" font-size="19" font-weight="500" text-anchor="end">IPv4</text>
+<text x="1018" y="54" fill="#11263d" font-size="22" font-weight="600" text-anchor="middle">Board PHY</text>
+<text x="1220" y="54" fill="#11263d" font-size="22" font-weight="600" text-anchor="middle">Linux host</text>
+<rect x="38" y="80" width="192" height="60" rx="8" fill="#dff6ef" stroke="none" stroke-width="1.7"/>
+<text x="134" y="118" fill="#007761" font-size="23" font-weight="600" text-anchor="middle">TX data</text>
+<rect x="306" y="80" width="144" height="60" rx="8" fill="#dff6ef" stroke="none" stroke-width="1.7"/>
+<text x="378.0" y="118" fill="#007761" font-size="22" font-weight="600" text-anchor="middle">TX store</text>
+<rect x="488" y="80" width="191" height="60" rx="8" fill="#dff6ef" stroke="none" stroke-width="1.7"/>
+<text x="583.5" y="118" fill="#007761" font-size="22" font-weight="600" text-anchor="middle">TCP sender</text>
+<rect x="717" y="80" width="149" height="60" rx="8" fill="#dff6ef" stroke="none" stroke-width="1.7"/>
+<text x="791.5" y="118" fill="#007761" font-size="22" font-weight="600" text-anchor="middle">TX MAC</text>
+<path d="M230 110 H300" stroke="#007761" fill="none" stroke-width="4"/>
+<path d="M306 110 l-13 -8 v16 z" fill="#007761"/>
+<path d="M450 110 H482" stroke="#007761" fill="none" stroke-width="4"/>
+<path d="M488 110 l-13 -8 v16 z" fill="#007761"/>
+<path d="M679 110 H711" stroke="#007761" fill="none" stroke-width="4"/>
+<path d="M717 110 l-13 -8 v16 z" fill="#007761"/>
+<path d="M866 110 H953" stroke="#007761" fill="none" stroke-width="4"/>
+<path d="M959 110 l-13 -8 v16 z" fill="#007761"/>
+<path d="M1077 110 H1152" stroke="#007761" fill="none" stroke-width="4"/>
+<path d="M1158 110 l-13 -8 v16 z" fill="#007761"/>
+<rect x="38" y="162" width="192" height="60" rx="8" fill="#e4efff" stroke="none" stroke-width="1.7"/>
+<text x="134" y="200" fill="#1654ad" font-size="23" font-weight="600" text-anchor="middle">RX ring</text>
+<rect x="306" y="162" width="144" height="60" rx="8" fill="#e4efff" stroke="none" stroke-width="1.7"/>
+<text x="378.0" y="200" fill="#1654ad" font-size="22" font-weight="600" text-anchor="middle">RX writes</text>
+<rect x="488" y="162" width="191" height="60" rx="8" fill="#e4efff" stroke="none" stroke-width="1.7"/>
+<text x="583.5" y="200" fill="#1654ad" font-size="22" font-weight="600" text-anchor="middle">TCP receiver</text>
+<rect x="717" y="162" width="149" height="60" rx="8" fill="#e4efff" stroke="none" stroke-width="1.7"/>
+<text x="791.5" y="200" fill="#1654ad" font-size="22" font-weight="600" text-anchor="middle">RX MAC</text>
+<path d="M306 192 H236" stroke="#1654ad" fill="none" stroke-width="4"/>
+<path d="M230 192 l13 -8 v16 z" fill="#1654ad"/>
+<path d="M488 192 H456" stroke="#1654ad" fill="none" stroke-width="4"/>
+<path d="M450 192 l13 -8 v16 z" fill="#1654ad"/>
+<path d="M717 192 H685" stroke="#1654ad" fill="none" stroke-width="4"/>
+<path d="M679 192 l13 -8 v16 z" fill="#1654ad"/>
+<path d="M959 192 H872" stroke="#1654ad" fill="none" stroke-width="4"/>
+<path d="M866 192 l13 -8 v16 z" fill="#1654ad"/>
+<path d="M1158 192 H1083" stroke="#1654ad" fill="none" stroke-width="4"/>
+<path d="M1077 192 l13 -8 v16 z" fill="#1654ad"/>
+<rect x="959" y="80" width="118" height="142" rx="8" fill="#e2ecf4" stroke="none" stroke-width="1.7"/>
+<text x="1018" y="125" fill="#11263d" font-size="24" font-weight="600" text-anchor="middle">PCS</text>
+<text x="1018" y="158" fill="#11263d" font-size="24" font-weight="600" text-anchor="middle">PMA</text>
+<text x="1018" y="191" fill="#11263d" font-size="24" font-weight="600" text-anchor="middle">GTY</text>
+<rect x="1158" y="80" width="124" height="142" rx="8" fill="#e2ecf4" stroke="none" stroke-width="1.7"/>
+<text x="1220" y="129" fill="#11263d" font-size="24" font-weight="600" text-anchor="middle">NIC</text>
+<text x="1220" y="163" fill="#11263d" font-size="23" font-weight="600" text-anchor="middle">TCP</text>
+<text x="1220" y="192" fill="#11263d" font-size="21" font-weight="600" text-anchor="middle">socket</text>
+<rect x="38" y="246" width="192" height="54" rx="8" fill="#efe9fb" stroke="none" stroke-width="1.7"/>
+<text x="134" y="281" fill="#65449e" font-size="22" font-weight="600" text-anchor="middle">Registers</text>
+<rect x="306" y="246" width="560" height="54" rx="8" fill="#efe9fb" stroke="none" stroke-width="1.7"/>
+<text x="586" y="281" fill="#65449e" font-size="22" font-weight="600" text-anchor="middle">RBCP register access over UDP</text>
+<path d="M230 273 H300" stroke="#65449e" fill="none" stroke-width="4"/>
+<path d="M306 273 l-13 -8 v16 z" fill="#65449e"/>
+<path d="M230 273 l13 -8 v16 z" fill="#65449e"/>
+<path d="M866 273 H954" stroke="#65449e" fill="none" stroke-width="4"/>
+<path d="M960 273 l-13 -8 v16 z" fill="#65449e"/>
+<path d="M866 273 l13 -8 v16 z" fill="#65449e"/>
+<path d="M1076 273 H1152" stroke="#65449e" fill="none" stroke-width="4"/>
+<path d="M1158 273 l-13 -8 v16 z" fill="#65449e"/>
+<path d="M1076 273 l13 -8 v16 z" fill="#65449e"/>
+<text x="1018" y="281" fill="#11263d" font-size="19" font-weight="600" text-anchor="middle">Same PHY</text>
+<text x="913" y="157" fill="#435e76" font-size="16" font-weight="700" text-anchor="middle">XGMII</text>
+<text x="1220" y="281" fill="#65449e" font-size="21" font-weight="600" text-anchor="middle">UDP tool</text>
+<rect x="22" y="339" width="1276" height="151" rx="11" fill="#f4f8fc" stroke="none" stroke-width="1.7"/>
+<text x="45" y="369" fill="#435e76" font-size="18" font-weight="700" text-anchor="start">LINK</text>
+<text x="255" y="369" fill="#435e76" font-size="18" font-weight="700" text-anchor="start">APPLICATION</text>
+<text x="611" y="369" fill="#435e76" font-size="18" font-weight="700" text-anchor="start">CLOCK DOMAINS</text>
+<text x="1000" y="369" fill="#435e76" font-size="18" font-weight="700" text-anchor="start">XGMII</text>
+<text x="45" y="412" fill="#11263d" font-size="22" font-weight="700" text-anchor="start">10 GbE</text>
+<text x="255" y="412" fill="#11263d" font-size="22" font-weight="500" text-anchor="start">64 bit × 156.25 MHz</text>
+<text x="611" y="412" fill="#11263d" font-size="22" font-weight="500" text-anchor="start">Shared clock</text>
+<text x="1000" y="412" fill="#11263d" font-size="22" font-weight="500" text-anchor="start">64 bit × 156.25 MHz</text>
+<text x="45" y="462" fill="#11263d" font-size="22" font-weight="700" text-anchor="start">25 GbE</text>
+<text x="255" y="462" fill="#11263d" font-size="22" font-weight="500" text-anchor="start">128 bit × 195.3125 MHz</text>
+<text x="611" y="462" fill="#11263d" font-size="22" font-weight="500" text-anchor="start">Async FIFO + width conversion</text>
+<text x="1000" y="462" fill="#11263d" font-size="22" font-weight="500" text-anchor="start">64 bit × 390.625 MHz</text>
+<path d="M45 432H1273" stroke="#d0dce7" stroke-width="1.5"/></g></svg>

@@ -1,0 +1,62 @@
+<svg width="1200" height="707" viewBox="0 0 1200 707" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="h desc"><title id="h">Where the memory goes</title><desc id="desc">RDX051 board totals. A common scale is used within each resource group. The application includes the receive ring.</desc>
+<rect x="0" y="0" width="1200" height="707" rx="0" fill="white" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1200" height="6" rx="0" fill="#007565" stroke="none" stroke-width="1.5"/>
+<text x="39" y="51" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#007565">XTCP    /    2.0.0      +      03   ROUTED DESIGN</text>
+<text x="39" y="101" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="35" fill="#11283d">Where the memory goes</text>
+<text x="39" y="134" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="19" fill="#486378">RDX051 board totals. A common scale is used within each resource group. The application includes the receive ring.</text>
+<rect x="40" y="164" width="18" height="18" rx="4" fill="#2057b7" stroke="none" stroke-width="1.5"/>
+<text x="69" y="179" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#486378">Endpoint</text>
+<rect x="249" y="164" width="18" height="18" rx="4" fill="#007565" stroke="none" stroke-width="1.5"/>
+<text x="278" y="179" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#486378">Application</text>
+<rect x="491" y="164" width="18" height="18" rx="4" fill="#a5bbcb" stroke="none" stroke-width="1.5"/>
+<text x="520" y="179" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#486378">Other board logic</text>
+<text x="40" y="219" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#11283d">LUT</text>
+<text x="40" y="251" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#486378">XTCP-10G-STD</text>
+<rect x="280" y="235" width="740" height="18" rx="2" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<rect x="280" y="235" width="227.55" height="18" rx="0" fill="#2057b7" stroke="none" stroke-width="1.5"/>
+<rect x="507.55" y="235" width="14.33263157894737" height="18" rx="0" fill="#007565" stroke="none" stroke-width="1.5"/>
+<rect x="521.8826315789473" y="235" width="43.64052631578947" height="18" rx="0" fill="#a5bbcb" stroke="none" stroke-width="1.5"/>
+<text x="1157" y="251" text-anchor="end" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#11283d">14,662</text>
+<text x="40" y="285" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#486378">XTCP-10G-BRAM</text>
+<rect x="280" y="269" width="740" height="18" rx="2" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<rect x="280" y="269" width="256.74105263157895" height="18" rx="0" fill="#2057b7" stroke="none" stroke-width="1.5"/>
+<rect x="536.7410526315789" y="269" width="13.982105263157894" height="18" rx="0" fill="#007565" stroke="none" stroke-width="1.5"/>
+<rect x="550.7231578947368" y="269" width="43.75736842105263" height="18" rx="0" fill="#a5bbcb" stroke="none" stroke-width="1.5"/>
+<text x="1157" y="285" text-anchor="end" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#11283d">16,149</text>
+<text x="40" y="319" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#486378">XTCP-25G-STD</text>
+<rect x="280" y="303" width="740" height="18" rx="2" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<rect x="280" y="303" width="648.24" height="18" rx="0" fill="#2057b7" stroke="none" stroke-width="1.5"/>
+<rect x="928.24" y="303" width="15.968421052631578" height="18" rx="0" fill="#007565" stroke="none" stroke-width="1.5"/>
+<rect x="944.2084210526316" y="303" width="43.13421052631579" height="18" rx="0" fill="#a5bbcb" stroke="none" stroke-width="1.5"/>
+<text x="1157" y="319" text-anchor="end" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#11283d">36,323</text>
+<text x="40" y="368" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#11283d">BRAM36 equivalents</text>
+<text x="40" y="400" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#486378">XTCP-10G-STD</text>
+<rect x="280" y="384" width="740" height="18" rx="2" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<rect x="280" y="384" width="187.3125" height="18" rx="0" fill="#2057b7" stroke="none" stroke-width="1.5"/>
+<rect x="467.3125" y="384" width="148.0" height="18" rx="0" fill="#007565" stroke="none" stroke-width="1.5"/>
+<text x="1157" y="400" text-anchor="end" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#11283d">145</text>
+<text x="40" y="434" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#486378">XTCP-10G-BRAM</text>
+<rect x="280" y="418" width="740" height="18" rx="2" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<rect x="280" y="418" width="187.3125" height="18" rx="0" fill="#2057b7" stroke="none" stroke-width="1.5"/>
+<rect x="467.3125" y="418" width="74.0" height="18" rx="0" fill="#007565" stroke="none" stroke-width="1.5"/>
+<text x="1157" y="434" text-anchor="end" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#11283d">113</text>
+<text x="40" y="468" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#486378">XTCP-25G-STD</text>
+<rect x="280" y="452" width="740" height="18" rx="2" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<rect x="280" y="452" width="402.375" height="18" rx="0" fill="#2057b7" stroke="none" stroke-width="1.5"/>
+<rect x="682.375" y="452" width="296.0" height="18" rx="0" fill="#007565" stroke="none" stroke-width="1.5"/>
+<text x="1157" y="468" text-anchor="end" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#11283d">302</text>
+<text x="40" y="517" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#11283d">UltraRAM blocks</text>
+<text x="40" y="549" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#486378">XTCP-10G-STD</text>
+<rect x="280" y="533" width="740" height="18" rx="2" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<rect x="280" y="533" width="87.05882352941177" height="18" rx="0" fill="#2057b7" stroke="none" stroke-width="1.5"/>
+<text x="1157" y="549" text-anchor="end" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#11283d">4</text>
+<text x="40" y="583" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#486378">XTCP-10G-BRAM</text>
+<rect x="280" y="567" width="740" height="18" rx="2" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<text x="1157" y="583" text-anchor="end" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#11283d">0</text>
+<text x="40" y="617" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#486378">XTCP-25G-STD</text>
+<rect x="280" y="601" width="740" height="18" rx="2" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<rect x="280" y="601" width="696.4705882352941" height="18" rx="0" fill="#2057b7" stroke="none" stroke-width="1.5"/>
+<text x="1157" y="617" text-anchor="end" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#11283d">32</text>
+<path d="M 40 648 L 1157 648" fill="none" stroke="#dae5ec" stroke-width="2"/>
+<text x="40" y="684" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#486378">Both 10G endpoints use 81 BRAM36 equivalents. The two example applications use 64 and 32, respectively.</text>
+</svg>

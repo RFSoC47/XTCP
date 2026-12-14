@@ -1,0 +1,58 @@
+<svg width="1200" height="622" viewBox="0 0 1200 622" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="h desc"><title id="h">One application interface, two line rates</title><desc id="desc">The reference design pairs the protocol endpoint with a user-owned receive ring and an external PHY.</desc>
+<rect x="0" y="0" width="1200" height="622" rx="0" fill="white" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1200" height="6" rx="0" fill="#007565" stroke="none" stroke-width="1.5"/>
+<text x="39" y="51" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#007565">XTCP    /    2.0.0      +      01   DATA PATH</text>
+<text x="39" y="101" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="35" fill="#11283d">One application interface, two line rates</text>
+<text x="39" y="134" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="19" fill="#486378">The reference design pairs the protocol endpoint with a user-owned receive ring and an external PHY.</text>
+<rect x="40" y="174" width="218" height="246" rx="10" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<text x="56" y="206" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#486378">USER LOGIC</text>
+<rect x="52" y="228" width="194" height="64" rx="8" fill="white" stroke="none" stroke-width="1.5"/>
+<text x="149.0" y="267" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#2057b7">Source / echo</text>
+<rect x="52" y="326" width="194" height="64" rx="8" fill="white" stroke="none" stroke-width="1.5"/>
+<text x="149.0" y="365" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#007565">Receive ring</text>
+<rect x="306" y="174" width="222" height="246" rx="10" fill="#e8f1ff" stroke="none" stroke-width="1.5"/>
+<text x="322" y="206" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#486378">TRANSPORT</text>
+<rect x="318" y="228" width="198" height="64" rx="8" fill="white" stroke="none" stroke-width="1.5"/>
+<text x="417.0" y="267" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#2057b7">TX store + TCP</text>
+<rect x="318" y="326" width="198" height="64" rx="8" fill="white" stroke="none" stroke-width="1.5"/>
+<text x="417.0" y="365" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#007565">TCP + reorder</text>
+<rect x="576" y="174" width="262" height="246" rx="10" fill="#dcf4eb" stroke="none" stroke-width="1.5"/>
+<text x="592" y="206" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#486378">FRAME PATH</text>
+<rect x="588" y="228" width="238" height="64" rx="8" fill="white" stroke="none" stroke-width="1.5"/>
+<text x="707.0" y="267" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#2057b7">Frame builder + MAC</text>
+<rect x="588" y="326" width="238" height="64" rx="8" fill="white" stroke="none" stroke-width="1.5"/>
+<text x="707.0" y="365" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#007565">MAC + validation</text>
+<rect x="886" y="174" width="274" height="246" rx="10" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<text x="902" y="206" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#486378">BOARD AND HOST</text>
+<rect x="898" y="228" width="250" height="64" rx="8" fill="white" stroke="none" stroke-width="1.5"/>
+<text x="1023.0" y="267" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#2057b7">PCS/PMA → host</text>
+<rect x="898" y="326" width="250" height="64" rx="8" fill="white" stroke="none" stroke-width="1.5"/>
+<text x="1023.0" y="365" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#007565">PCS/PMA ← host</text>
+<path d="M 252 260 L 302 260" fill="none" stroke="#2057b7" stroke-width="3"/>
+<path fill="#2057b7" d="M 312 260 l -13 -7 v 14 Z"/>
+<path d="M 312 358 L 262 358" fill="none" stroke="#007565" stroke-width="3"/>
+<path fill="#007565" d="M 252 358 l 13 -7 v 14 Z"/>
+<path d="M 522 260 L 572 260" fill="none" stroke="#2057b7" stroke-width="3"/>
+<path fill="#2057b7" d="M 582 260 l -13 -7 v 14 Z"/>
+<path d="M 582 358 L 532 358" fill="none" stroke="#007565" stroke-width="3"/>
+<path fill="#007565" d="M 522 358 l 13 -7 v 14 Z"/>
+<path d="M 832 260 L 882 260" fill="none" stroke="#2057b7" stroke-width="3"/>
+<path fill="#2057b7" d="M 892 260 l -13 -7 v 14 Z"/>
+<path d="M 892 358 L 842 358" fill="none" stroke="#007565" stroke-width="3"/>
+<path fill="#007565" d="M 832 358 l 13 -7 v 14 Z"/>
+<text x="41" y="461" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#486378">MODEL</text>
+<text x="307" y="461" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#486378">APPLICATION</text>
+<text x="578" y="461" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#486378">CLOCK CROSSING</text>
+<text x="889" y="461" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#486378">XGMII</text>
+<path d="M 40 480 L 1158 480" fill="none" stroke="#dae5ec" stroke-width="2"/>
+<text x="41" y="510" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#11283d">10G-STD / 10G-BRAM</text>
+<text x="307" y="510" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="18" fill="#11283d">64 b × 156.25 MHz</text>
+<text x="578" y="510" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="18" fill="#11283d">Shared clock net</text>
+<text x="889" y="510" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="18" fill="#11283d">64 b × 156.25 MHz</text>
+<path d="M 40 532 L 1158 532" fill="none" stroke="#dae5ec" stroke-width="2"/>
+<text x="41" y="562" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#11283d">25G-STD</text>
+<text x="307" y="562" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="18" fill="#11283d">128 b × 195.3125 MHz</text>
+<text x="578" y="562" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="18" fill="#11283d">Width adapters + FIFOs</text>
+<text x="889" y="562" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="18" fill="#11283d">64 b × 390.625 MHz</text>
+<text x="40" y="602" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#486378">Control path     UDP / RBCP     →     byte-addressed registers in the application clock domain</text>
+</svg>

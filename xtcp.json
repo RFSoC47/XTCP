@@ -1,0 +1,158 @@
+{
+  "version": "2.0.0",
+  "top": "xtcp",
+  "ip": "xtcp:network:xtcp:2.0",
+  "tool": "Vivado 2025.2",
+  "xpm": [
+    "XPM_MEMORY",
+    "XPM_CDC"
+  ],
+  "parameters": {
+    "LOCAL_MAC": 48,
+    "LOCAL_IP": 32,
+    "TCP_PORT": 16,
+    "RBCP_PORT": 16
+  },
+  "compile_order": [
+    "ip_repo/xtcp/hdl/third_party/mac/lfsr.v",
+    "ip_repo/xtcp/hdl/third_party/axis/axis_adapter.v",
+    "ip_repo/xtcp/hdl/third_party/axis/axis_async_fifo.v",
+    "ip_repo/xtcp/hdl/third_party/axis/axis_async_fifo_adapter.v",
+    "ip_repo/xtcp/hdl/third_party/mac/xtcp25_axis_xgmii_rx_64.v",
+    "ip_repo/xtcp/hdl/third_party/mac/xtcp25_axis_xgmii_tx_64.v",
+    "ip_repo/xtcp/hdl/std25/xtcp_g25_frame_tx.sv",
+    "ip_repo/xtcp/hdl/std25/xtcp_g25_packet_builder.sv",
+    "ip_repo/xtcp/hdl/std25/xtcp_g25_rbcp_engine.sv",
+    "ip_repo/xtcp/hdl/std25/xtcp_g25_rx_reorder_mem.sv",
+    "ip_repo/xtcp/hdl/std25/xtcp_g25_tx_store.sv",
+    "ip_repo/xtcp/hdl/std25/xtcp_g25_wide_frame_rx.sv",
+    "ip_repo/xtcp/hdl/std25/xtcp_g25_wide_mac_bridge.sv",
+    "ip_repo/xtcp/hdl/std25/xtcp_g25_tcp_core.sv",
+    "ip_repo/xtcp/hdl/std25/xtcp_std25.v",
+    "ip_repo/xtcp/hdl/third_party/mac/axis_xgmii_rx_64.v",
+    "ip_repo/xtcp/hdl/third_party/mac/axis_xgmii_tx_64.v",
+    "ip_repo/xtcp/hdl/std10/xtcp_g10_frame_rx.sv",
+    "ip_repo/xtcp/hdl/std10/xtcp_g10_frame_tx.sv",
+    "ip_repo/xtcp/hdl/std10/xtcp_g10_loss_guard.sv",
+    "ip_repo/xtcp/hdl/std10/xtcp_g10_packet_builder.sv",
+    "ip_repo/xtcp/hdl/std10/xtcp_g10_rbcp_engine.sv",
+    "ip_repo/xtcp/hdl/std10/xtcp_g10_rx_reorder_mem.sv",
+    "ip_repo/xtcp/hdl/std10/xtcp_g10_tx_store.sv",
+    "ip_repo/xtcp/hdl/std10/xtcp_g10_tcp_core.sv",
+    "ip_repo/xtcp/hdl/std10/xtcp_std10.v",
+    "ip_repo/xtcp/hdl/bram10/xtcp_b10_frame_rx.sv",
+    "ip_repo/xtcp/hdl/bram10/xtcp_b10_frame_tx.sv",
+    "ip_repo/xtcp/hdl/bram10/xtcp_b10_packet_builder.sv",
+    "ip_repo/xtcp/hdl/bram10/xtcp_b10_rbcp_engine.sv",
+    "ip_repo/xtcp/hdl/bram10/xtcp_b10_tx_store.sv",
+    "ip_repo/xtcp/hdl/bram10/xtcp_b10_tcp_core.sv",
+    "ip_repo/xtcp/hdl/bram10/xtcp_bram10.v",
+    "ip_repo/xtcp/hdl/xtcp.v"
+  ],
+  "example_order": [
+    "examples/xtcp_example_app_std10.sv",
+    "examples/xtcp_example_app_bram10.sv",
+    "examples/xtcp_example_app_std25.sv",
+    "examples/xtcp_example_app.sv"
+  ],
+  "products": [
+    {
+      "name": "XTCP-10G-STD",
+      "MODEL": 0,
+      "fixed_bindings": ".PROFILE(0), .TIER(1), .ENABLE_DIAGNOSTICS(0), .G10_RX_ADDR_BITS(18), .G10_TX_ADDR_BITS(18)",
+      "engine": "xtcp_g10_tcp_core",
+      "app_hz": 156250000,
+      "line_hz": 156250000,
+      "mtu": [
+        1500
+      ],
+      "rx_bits": 18,
+      "tx_bits": 18,
+      "data_bits": 64,
+      "write_lanes": 8,
+      "count_bits": 4,
+      "expected_revision": 21,
+      "app": "examples/xtcp_example_app_std10.sv",
+      "implementation_files": [
+        "ip_repo/xtcp/hdl/third_party/mac/lfsr.v",
+        "ip_repo/xtcp/hdl/third_party/mac/axis_xgmii_rx_64.v",
+        "ip_repo/xtcp/hdl/third_party/mac/axis_xgmii_tx_64.v",
+        "ip_repo/xtcp/hdl/std10/xtcp_g10_frame_rx.sv",
+        "ip_repo/xtcp/hdl/std10/xtcp_g10_frame_tx.sv",
+        "ip_repo/xtcp/hdl/std10/xtcp_g10_loss_guard.sv",
+        "ip_repo/xtcp/hdl/std10/xtcp_g10_packet_builder.sv",
+        "ip_repo/xtcp/hdl/std10/xtcp_g10_rbcp_engine.sv",
+        "ip_repo/xtcp/hdl/std10/xtcp_g10_rx_reorder_mem.sv",
+        "ip_repo/xtcp/hdl/std10/xtcp_g10_tx_store.sv",
+        "ip_repo/xtcp/hdl/std10/xtcp_g10_tcp_core.sv",
+        "ip_repo/xtcp/hdl/std10/xtcp_std10.v"
+      ]
+    },
+    {
+      "name": "XTCP-10G-BRAM",
+      "MODEL": 1,
+      "fixed_bindings": ".PROFILE(0), .G10_RX_ADDR_BITS(17), .G10_TX_ADDR_BITS(18)",
+      "engine": "xtcp_b10_tcp_core",
+      "app_hz": 156250000,
+      "line_hz": 156250000,
+      "mtu": [
+        1500
+      ],
+      "rx_bits": 17,
+      "tx_bits": 18,
+      "data_bits": 64,
+      "write_lanes": 8,
+      "count_bits": 4,
+      "expected_revision": 28,
+      "app": "examples/xtcp_example_app_bram10.sv",
+      "implementation_files": [
+        "ip_repo/xtcp/hdl/third_party/mac/lfsr.v",
+        "ip_repo/xtcp/hdl/third_party/mac/axis_xgmii_rx_64.v",
+        "ip_repo/xtcp/hdl/third_party/mac/axis_xgmii_tx_64.v",
+        "ip_repo/xtcp/hdl/bram10/xtcp_b10_frame_rx.sv",
+        "ip_repo/xtcp/hdl/bram10/xtcp_b10_frame_tx.sv",
+        "ip_repo/xtcp/hdl/bram10/xtcp_b10_packet_builder.sv",
+        "ip_repo/xtcp/hdl/bram10/xtcp_b10_rbcp_engine.sv",
+        "ip_repo/xtcp/hdl/bram10/xtcp_b10_tx_store.sv",
+        "ip_repo/xtcp/hdl/bram10/xtcp_b10_tcp_core.sv",
+        "ip_repo/xtcp/hdl/bram10/xtcp_bram10.v"
+      ]
+    },
+    {
+      "name": "XTCP-25G-STD",
+      "MODEL": 2,
+      "fixed_bindings": ".PROFILE(2), .RX_ADDR_BITS(19), .TX_ADDR_BITS(20), .REORDER_SLOT_BITS(8), .ENABLE_DIAGNOSTICS(0)",
+      "engine": "xtcp_g25_tcp_core",
+      "app_hz": 195312500,
+      "line_hz": 390625000,
+      "mtu": [
+        1500,
+        9000
+      ],
+      "rx_bits": 19,
+      "tx_bits": 20,
+      "data_bits": 128,
+      "write_lanes": 16,
+      "count_bits": 5,
+      "expected_revision": 36,
+      "app": "examples/xtcp_example_app_std25.sv",
+      "implementation_files": [
+        "ip_repo/xtcp/hdl/third_party/mac/lfsr.v",
+        "ip_repo/xtcp/hdl/third_party/axis/axis_adapter.v",
+        "ip_repo/xtcp/hdl/third_party/axis/axis_async_fifo.v",
+        "ip_repo/xtcp/hdl/third_party/axis/axis_async_fifo_adapter.v",
+        "ip_repo/xtcp/hdl/third_party/mac/xtcp25_axis_xgmii_rx_64.v",
+        "ip_repo/xtcp/hdl/third_party/mac/xtcp25_axis_xgmii_tx_64.v",
+        "ip_repo/xtcp/hdl/std25/xtcp_g25_frame_tx.sv",
+        "ip_repo/xtcp/hdl/std25/xtcp_g25_packet_builder.sv",
+        "ip_repo/xtcp/hdl/std25/xtcp_g25_rbcp_engine.sv",
+        "ip_repo/xtcp/hdl/std25/xtcp_g25_rx_reorder_mem.sv",
+        "ip_repo/xtcp/hdl/std25/xtcp_g25_tx_store.sv",
+        "ip_repo/xtcp/hdl/std25/xtcp_g25_wide_frame_rx.sv",
+        "ip_repo/xtcp/hdl/std25/xtcp_g25_wide_mac_bridge.sv",
+        "ip_repo/xtcp/hdl/std25/xtcp_g25_tcp_core.sv",
+        "ip_repo/xtcp/hdl/std25/xtcp_std25.v"
+      ]
+    }
+  ]
+}

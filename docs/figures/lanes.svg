@@ -1,0 +1,87 @@
+<svg width="1200" height="680" viewBox="0 0 1200 680" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="h desc"><title id="h">Byte order and receive-ring wrap</title><desc id="desc">64-bit application example. The first byte of an aligned beat is in bits 63 through 56.</desc>
+<rect x="0" y="0" width="1200" height="680" rx="0" fill="white" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1200" height="6" rx="0" fill="#007565" stroke="none" stroke-width="1.5"/>
+<text x="39" y="51" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#007565">XTCP    /    2.0.0      +      02   INTERFACE</text>
+<text x="39" y="101" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="35" fill="#11283d">Byte order and receive-ring wrap</text>
+<text x="39" y="134" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="19" fill="#486378">64-bit application example. The first byte of an aligned beat is in bits 63 through 56.</text>
+<text x="381" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#486378">lane 7</text>
+<text x="484" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#486378">lane 6</text>
+<text x="587" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#486378">lane 5</text>
+<text x="690" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#486378">lane 4</text>
+<text x="793" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#486378">lane 3</text>
+<text x="896" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#486378">lane 2</text>
+<text x="999" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#486378">lane 1</text>
+<text x="1102" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#486378">lane 0</text>
+<text x="40" y="231" text-anchor="start" font-family="Consolas, monospace" font-weight="700" font-size="20" fill="#11283d">USER_TX_D</text>
+<text x="40" y="256" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#486378">TX_B = 3</text>
+<rect x="336" y="205" width="90" height="63" rx="7" fill="#e8f1ff" stroke="none" stroke-width="1.5"/>
+<text x="381" y="246" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#2057b7">11</text>
+<rect x="439" y="205" width="90" height="63" rx="7" fill="#e8f1ff" stroke="none" stroke-width="1.5"/>
+<text x="484" y="246" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#2057b7">22</text>
+<rect x="542" y="205" width="90" height="63" rx="7" fill="#e8f1ff" stroke="none" stroke-width="1.5"/>
+<text x="587" y="246" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#2057b7">33</text>
+<rect x="645" y="205" width="90" height="63" rx="7" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<text x="690" y="246" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#486378">·</text>
+<rect x="748" y="205" width="90" height="63" rx="7" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<text x="793" y="246" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#486378">·</text>
+<rect x="851" y="205" width="90" height="63" rx="7" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<text x="896" y="246" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#486378">·</text>
+<rect x="954" y="205" width="90" height="63" rx="7" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<text x="999" y="246" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#486378">·</text>
+<rect x="1057" y="205" width="90" height="63" rx="7" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<text x="1102" y="246" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#486378">·</text>
+<text x="40" y="317" text-anchor="start" font-family="Consolas, monospace" font-weight="700" font-size="20" fill="#11283d">USER_RX_WDAT</text>
+<text x="40" y="342" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#486378">WADR mod 8 = 2</text>
+<rect x="336" y="291" width="90" height="63" rx="7" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<text x="381" y="332" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#486378">·</text>
+<rect x="439" y="291" width="90" height="63" rx="7" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<text x="484" y="332" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#486378">·</text>
+<rect x="542" y="291" width="90" height="63" rx="7" fill="#dcf4eb" stroke="none" stroke-width="1.5"/>
+<text x="587" y="332" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#007565">11</text>
+<rect x="645" y="291" width="90" height="63" rx="7" fill="#dcf4eb" stroke="none" stroke-width="1.5"/>
+<text x="690" y="332" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#007565">22</text>
+<rect x="748" y="291" width="90" height="63" rx="7" fill="#dcf4eb" stroke="none" stroke-width="1.5"/>
+<text x="793" y="332" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#007565">33</text>
+<rect x="851" y="291" width="90" height="63" rx="7" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<text x="896" y="332" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#486378">·</text>
+<rect x="954" y="291" width="90" height="63" rx="7" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<text x="999" y="332" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#486378">·</text>
+<rect x="1057" y="291" width="90" height="63" rx="7" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<text x="1102" y="332" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#486378">·</text>
+<text x="40" y="403" text-anchor="start" font-family="Consolas, monospace" font-weight="700" font-size="20" fill="#11283d">USER_RX_WENB</text>
+<text x="40" y="428" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#486378">mask = 0x38</text>
+<rect x="336" y="377" width="90" height="63" rx="7" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<text x="381" y="418" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#486378">0</text>
+<rect x="439" y="377" width="90" height="63" rx="7" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<text x="484" y="418" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#486378">0</text>
+<rect x="542" y="377" width="90" height="63" rx="7" fill="#dcf4eb" stroke="none" stroke-width="1.5"/>
+<text x="587" y="418" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#007565">1</text>
+<rect x="645" y="377" width="90" height="63" rx="7" fill="#dcf4eb" stroke="none" stroke-width="1.5"/>
+<text x="690" y="418" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#007565">1</text>
+<rect x="748" y="377" width="90" height="63" rx="7" fill="#dcf4eb" stroke="none" stroke-width="1.5"/>
+<text x="793" y="418" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#007565">1</text>
+<rect x="851" y="377" width="90" height="63" rx="7" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<text x="896" y="418" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#486378">0</text>
+<rect x="954" y="377" width="90" height="63" rx="7" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<text x="999" y="418" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#486378">0</text>
+<rect x="1057" y="377" width="90" height="63" rx="7" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+<text x="1102" y="418" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="25" fill="#486378">0</text>
+<path d="M 40 479 L 1158 479" fill="none" stroke="#dae5ec" stroke-width="2"/>
+<text x="40" y="524" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#11283d">Byte-address wrap</text>
+<text x="40" y="554" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#486378">Example with 17 address bits</text>
+<text x="40" y="582" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#486378">Four bytes in two RAM rows</text>
+<rect x="336" y="505" width="186" height="92" rx="8" fill="#fff1dc" stroke="none" stroke-width="1.5"/>
+<text x="429" y="538" text-anchor="middle" font-family="Consolas, monospace" font-weight="400" font-size="19" fill="#11283d">0x1FFFE</text>
+<text x="429" y="576" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="24" fill="#b64d21">A0</text>
+<rect x="542" y="505" width="186" height="92" rx="8" fill="#fff1dc" stroke="none" stroke-width="1.5"/>
+<text x="635" y="538" text-anchor="middle" font-family="Consolas, monospace" font-weight="400" font-size="19" fill="#11283d">0x1FFFF</text>
+<text x="635" y="576" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="24" fill="#b64d21">A1</text>
+<rect x="748" y="505" width="186" height="92" rx="8" fill="#dcf4eb" stroke="none" stroke-width="1.5"/>
+<text x="841" y="538" text-anchor="middle" font-family="Consolas, monospace" font-weight="400" font-size="19" fill="#11283d">0x00000</text>
+<text x="841" y="576" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="24" fill="#007565">A2</text>
+<rect x="954" y="505" width="186" height="92" rx="8" fill="#dcf4eb" stroke="none" stroke-width="1.5"/>
+<text x="1047" y="538" text-anchor="middle" font-family="Consolas, monospace" font-weight="400" font-size="19" fill="#11283d">0x00001</text>
+<text x="1047" y="576" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="24" fill="#007565">A3</text>
+<path d="M 738 493 L 738 609" fill="none" stroke="#b64d21" stroke-width="3"/>
+<text x="40" y="650" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#486378">The read pointer advances only when the consumer takes data. Ring wrap is independent of the TCP sequence number.</text>
+</svg>
