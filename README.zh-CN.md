@@ -2,7 +2,7 @@
 
 [English](README.md) · **简体中文**　｜　[集成手册](docs/集成手册.md) · [Linux 主机配置](docs/Linux.md#linux-专用数据口设置) · [Vivado IP](ip_repo) · [参考设计](boards/rdx051) · [下载](https://github.com/RFSoC47/XTCP/releases/tag/v2.0.0)
 
-XTCP 面向高速数据采集与读出，在 FPGA 内实现单连接 TCP、IPv4、以太网 MAC 和基于 UDP 的 RBCP 寄存器访问。主机用标准 TCP 套接字收发数据。三种型号共用一套 IP，25G 标准帧和 Jumbo 共用一份位流。
+**XTCP（eXtreme TCP）** 面向高速数据采集与读出，在 FPGA 内实现单连接 TCP、IPv4、以太网 MAC 和基于 UDP 的 RBCP 寄存器访问。主机用标准 TCP 套接字收发数据。三种型号共用一套 IP，25G 标准帧和 Jumbo 共用一份位流。
 
 ## RDX051 实测吞吐量
 

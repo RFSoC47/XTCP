@@ -2,7 +2,7 @@
 
 **English** · [简体中文](README.zh-CN.md)　|　[Integration](INTEGRATION.md) · [Linux host](docs/Linux.md) · [Vivado IP](ip_repo) · [Board designs](boards/rdx051) · [Downloads](https://github.com/RFSoC47/XTCP/releases/tag/v2.0.0)
 
-XTCP streams readout data between FPGA logic and a standard TCP socket. One Vivado IP provides three single-connection endpoints with an Ethernet MAC, IPv4, TCP and UDP register access. A single 25G image handles standard and jumbo frames.
+**XTCP (eXtreme TCP)** streams readout data between FPGA logic and a standard TCP socket. One Vivado IP provides three single-connection endpoints with an Ethernet MAC, IPv4, TCP and UDP register access. A single 25G image handles standard and jumbo frames.
 
 ## Measured throughput on RDX051
 
